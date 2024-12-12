@@ -1,0 +1,11 @@
+flask
+opencv-python
+tensorflow
+numpy
+pandas
+openpyxl
+scikit-learn
+matplotlib
+nbformat
+nbconvert
+importnb
